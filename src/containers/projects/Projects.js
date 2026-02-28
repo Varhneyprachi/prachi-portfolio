@@ -1,4 +1,3 @@
-
 import React from "react";
 import "./Projects.css";
 import GithubRepoCard from "../../components/githubRepoCard/GithubRepoCard";
@@ -37,6 +36,30 @@ const MY_PROJECTS = [
       description:
         "Machine-learning based recommendation system with web interface.",
       url: "https://movie-recommendation-sass.onrender.com/",
+      primaryLanguage: { name: "Python", color: "#3572A5" },
+      stargazers: { totalCount: 0 },
+      forkCount: 0,
+    },
+  },
+  {
+    id: "ai-pdf-chatbot",
+    node: {
+      nameWithOwner: "AI PDF Chatbot",
+      description:
+        "AI-powered chatbot that allows users to upload PDFs and ask questions from the document using LLM and vector search.",
+      url: "https://ai-pdf-chatbot-hzb9.onrender.com/",
+      primaryLanguage: { name: "Python", color: "#3572A5" },
+      stargazers: { totalCount: 0 },
+      forkCount: 0,
+    },
+  },
+  {
+    id: "resume-parser",
+    node: {
+      nameWithOwner: "AI Resume Screening App",
+      description:
+        "AI-powered resume screening tool that parses resumes and evaluates candidates automatically using NLP.",
+      url: "https://resume-parser-1-1evd.onrender.com",
       primaryLanguage: { name: "Python", color: "#3572A5" },
       stargazers: { totalCount: 0 },
       forkCount: 0,

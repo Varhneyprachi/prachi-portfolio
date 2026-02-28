@@ -1,7 +1,6 @@
 import React, { Component } from "react";
 import Header from "../../../components/header/Header";
 import Footer from "../../../components/footer/Footer";
-import TopButton from "../../../components/topButton/TopButton";
 import { Fade } from "react-reveal";
 import "./Error.css";
 import { Link } from "react-router-dom";
@@ -32,7 +31,6 @@ export default class Error extends Component {
           </Fade>
         </div>
         <Footer theme={this.props.theme} />
-        <TopButton theme={this.props.theme} />
       </div>
     );
   }

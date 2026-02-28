@@ -12,7 +12,7 @@ const MY_PROJECTS = [
       description:
         "MERN stack appointment booking system with JWT authentication and automated reminders.",
       url: "https://medi-sync-wwy7.vercel.app/",
-      primaryLanguage: { name: "JavaScript", color: "#f1e05a" }
+      primaryLanguage: { name: "JavaScript", color: "#f1e05a" },
     },
   },
   {
@@ -22,7 +22,7 @@ const MY_PROJECTS = [
       description:
         "Full-stack app with Firebase authentication and pantry tracking.",
       url: "https://food-saver-ecru.vercel.app/",
-      primaryLanguage: { name: "JavaScript", color: "#f1e05a" }
+      primaryLanguage: { name: "JavaScript", color: "#f1e05a" },
     },
   },
   {
@@ -32,7 +32,27 @@ const MY_PROJECTS = [
       description:
         "Machine-learning based recommendation system with web interface.",
       url: "https://movie-recommendation-sass.onrender.com/",
-      primaryLanguage: { name: "Python", color: "#3572A5" }
+      primaryLanguage: { name: "Python", color: "#3572A5" },
+    },
+  },
+  {
+    id: "ai-pdf-chatbot",
+    node: {
+      nameWithOwner: "AI PDF Chatbot",
+      description:
+        "AI chatbot that lets users upload PDFs and ask questions from documents using LLM and vector search.",
+      url: "https://ai-pdf-chatbot-hzb9.onrender.com/",
+      primaryLanguage: { name: "Python", color: "#3572A5" },
+    },
+  },
+  {
+    id: "resume-parser",
+    node: {
+      nameWithOwner: "AI Resume Screening App",
+      description:
+        "AI-powered resume screening tool that parses resumes and evaluates candidates automatically using NLP.",
+      url: "https://resume-parser-1-1evd.onrender.com",
+      primaryLanguage: { name: "Python", color: "#3572A5" },
     },
   },
 ];
