@@ -231,7 +231,7 @@ const experience = {
           color: "#0071C5",
         },
         {
-          title: "Analyst Intern",
+          title: "Software Engineer",
           company: "Capgemini",
           duration: "Apr 2026 – Jun 2026",
           location: "Noida",
