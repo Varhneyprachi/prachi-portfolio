@@ -55,12 +55,11 @@ const socialMediaLinks = [
     backgroundColor: "#D14836",
   },
   {
-  name: "LeetCode",
-  link: "https://leetcode.com/u/Varshneyprachi/",
-  fontAwesomeIcon: "simple-icons:leetcode",
-  backgroundColor: "#FFA116",
-},
-
+    name: "LeetCode",
+    link: "https://leetcode.com/u/Varshneyprachi/",
+    fontAwesomeIcon: "simple-icons:leetcode",
+    backgroundColor: "#FFA116",
+  },
 ];
 
 // =======================
@@ -80,9 +79,15 @@ const skills = {
       softwareSkills: [
         { skillName: "HTML5", fontAwesomeClassname: "simple-icons:html5" },
         { skillName: "CSS3", fontAwesomeClassname: "fa-css3" },
-        { skillName: "JavaScript", fontAwesomeClassname: "simple-icons:javascript" },
+        {
+          skillName: "JavaScript",
+          fontAwesomeClassname: "simple-icons:javascript",
+        },
         { skillName: "ReactJS", fontAwesomeClassname: "simple-icons:react" },
-        { skillName: "NodeJS", fontAwesomeClassname: "devicon-plain:nodejs-wordmark" },
+        {
+          skillName: "NodeJS",
+          fontAwesomeClassname: "devicon-plain:nodejs-wordmark",
+        },
         { skillName: "MongoDB", fontAwesomeClassname: "simple-icons:mongodb" },
       ],
     },
@@ -97,8 +102,14 @@ const skills = {
       ],
       softwareSkills: [
         { skillName: "Python", fontAwesomeClassname: "simple-icons:python" },
-        { skillName: "TensorFlow", fontAwesomeClassname: "simple-icons:tensorflow" },
-        { skillName: "Scikit Learn", fontAwesomeClassname: "simple-icons:scikitlearn" },
+        {
+          skillName: "TensorFlow",
+          fontAwesomeClassname: "simple-icons:tensorflow",
+        },
+        {
+          skillName: "Scikit Learn",
+          fontAwesomeClassname: "simple-icons:scikitlearn",
+        },
       ],
     },
     {
@@ -113,7 +124,10 @@ const skills = {
       softwareSkills: [
         { skillName: "AWS", fontAwesomeClassname: "simple-icons:amazonaws" },
         { skillName: "Docker", fontAwesomeClassname: "simple-icons:docker" },
-        { skillName: "GitHub Actions", fontAwesomeClassname: "simple-icons:githubactions" },
+        {
+          skillName: "GitHub Actions",
+          fontAwesomeClassname: "simple-icons:githubactions",
+        },
       ],
     },
   ],
@@ -122,7 +136,6 @@ const skills = {
 const competitiveSites = {
   competitiveSites: [],
 };
-
 
 // =======================
 // EDUCATION
@@ -212,9 +225,20 @@ const experience = {
           company: "Freelance / Self Project",
           duration: "Jan 2024 – Mar 2024",
           location: "Remote",
-          description: "Built responsive web applications and integrated REST APIs.",
+          description:
+            "Built responsive web applications and integrated REST APIs.",
           logo_path: "codesoft.png",
           color: "#0071C5",
+        },
+        {
+          title: "Analyst Intern",
+          company: "Capgemini",
+          duration: "Apr 2026 – Jun 2026",
+          location: "Noida",
+          description:
+            "Developed interactive dashboards and performed data analysis using Tableau and Qlik to derive business insights.",
+          logo_path: "image.png",
+          color: "#0070AD",
         },
       ],
     },
@@ -249,9 +273,7 @@ const contactPageData = {
 // =======================
 const openSource = {
   githubUserName: "Varhneyprachi",
-  githubConvertedToken: btoa(
-    ""
-  ),
+  githubConvertedToken: btoa(""),
 };
 // =======================
 // CODING PROFILES (DSA)
@@ -268,7 +290,6 @@ const codingProfiles = {
     profileLink: "https://github.com/Varhneyprachi",
   },
 };
-
 
 export {
   settings,
