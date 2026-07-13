@@ -38,7 +38,7 @@ const greeting = {
 const socialMediaLinks = [
   {
     name: "Github",
-    link: "https://github.com/Varhneyprachi",
+    link: "https://github.com/VarshneyPrachi",
     fontAwesomeIcon: "fa-github",
     backgroundColor: "#181717",
   },
