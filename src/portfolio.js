@@ -281,7 +281,7 @@ const openSource = {
 const codingProfiles = {
   leetcode: {
     username: "prachivarshney", // CHANGE if needed
-    profileLink: "https://leetcode.com/prachivarshney/",
+    profileLink: "https://leetcode.com/u/Varshneyprachi/",
     solved: "300+",
     streak: "50+ days", // optional, can remove
   },
