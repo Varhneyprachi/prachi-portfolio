@@ -272,7 +272,7 @@ const contactPageData = {
 // OPEN SOURCE (GITHUB)
 // =======================
 const openSource = {
-  githubUserName: "Varhneyprachi",
+  githubUserName: "Varshneyprachi",
   githubConvertedToken: btoa(""),
 };
 // =======================
@@ -286,8 +286,8 @@ const codingProfiles = {
     streak: "50+ days", // optional, can remove
   },
   github: {
-    username: "Varhneyprachi",
-    profileLink: "https://github.com/Varhneyprachi",
+    username: "Varshneyprachi",
+    profileLink: "https://github.com/VarshneyPrachi",
   },
 };
 
