@@ -8,7 +8,7 @@ export default function GithubStats({ theme }) {
       </h2>
 
       <img
-        src="https://github-readme-stats.vercel.app/api?username=Varhneyprachi&show_icons=true&hide_border=true"
+        src="https://github-readme-stats.vercel.app/api?username=Varshneyprachi&show_icons=true&hide_border=true"
         alt="Prachi Varshney GitHub Stats"
         style={{ maxWidth: "100%" }}
       />
