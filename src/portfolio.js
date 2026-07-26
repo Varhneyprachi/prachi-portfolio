@@ -29,7 +29,7 @@ const greeting = {
   resumeLink:
     "https://drive.google.com/file/d/1QTrLQb5-KmOKh7mFPvwy5sCRow7HUd5y/view",
   portfolio_repository: "",
-  githubProfile: "https://github.com/Varhneyprachi",
+  githubProfile: "https://github.com/Varshneyprachi",
 };
 
 // =======================
