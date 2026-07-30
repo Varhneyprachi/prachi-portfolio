@@ -237,6 +237,7 @@ const experience = {
           location: "Noida",
           description:
             "Developed interactive dashboards and performed data analysis using Tableau and Qlik to derive business insights.",
+          certificate_link: "https://drive.google.com/file/d/149VoxoBm536P5jjwXkMTh0KAhomZbMiV/view?usp=sharing",
           logo_path: "image.png",
           color: "#0070AD",
         },
