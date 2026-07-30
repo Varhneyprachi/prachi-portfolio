@@ -129,7 +129,7 @@ class ExperienceCard extends Component {
                       textDecoration: "none",
                     }}
                   >
-                    📄 View Certificate
+                     View Certificate
                   </a>
                 )}
               </div>
