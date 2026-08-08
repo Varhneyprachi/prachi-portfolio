@@ -130,11 +130,6 @@ docker-compose up --build
 
 ---
 
-## 📸 Preview
-
-<p align="center">
-  <img src="./images/old-record.gif" alt="Portfolio Preview" width="90%">
-</p>
 
 ---
 
