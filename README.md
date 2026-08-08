@@ -9,8 +9,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Varshneyprachi">GitHub</a> •
-  <a href="https://linkedin.com/in/prachivarshney26">LinkedIn</a> •
+  <a href="https://prachi-portfolio-vert.vercel.app/">
+    🚀 Live Portfolio
+  </a>
+  &nbsp; • &nbsp;
+  <a href="https://github.com/Varshneyprachi">GitHub</a>
+  &nbsp; • &nbsp;
+  <a href="https://linkedin.com/in/prachivarshney26">LinkedIn</a>
+  &nbsp; • &nbsp;
   <a href="https://leetcode.com/u/Varshneyprachi/">LeetCode</a>
 </p>
 
@@ -43,7 +49,7 @@ The portfolio follows a **component-based architecture** with centralized portfo
 * 📊 GitHub & Coding Statistics
 * 🔍 SEO Support
 * 🐳 Docker Support
-* ☁️ GitHub Pages Deployment
+* ☁️ Vercel Deployment
 * ⚙️ GitHub Actions Automation
 
 ---
@@ -60,7 +66,7 @@ Node.js • GitHub GraphQL API • Node Fetch • dotenv
 
 **Tools & Deployment**
 
-Git • GitHub • Docker • Docker Compose • GitHub Pages • GitHub Actions
+Git • GitHub • Docker • Docker Compose • Vercel • GitHub Actions
 
 ---
 
@@ -130,9 +136,6 @@ docker-compose up --build
 
 ---
 
-
----
-
 ## 🎨 Customization
 
 Most portfolio information can be updated from:
@@ -179,9 +182,9 @@ src/theme.js
 Interested in **Web Development, Cloud Technologies, Machine Learning and Open Source**.
 
 <p align="center">
-  <a href="https://github.com/Varshneyprachi">GitHub</a> •
-  <a href="https://linkedin.com/in/prachivarshney26">LinkedIn</a> •
-  <a href="https://leetcode.com/u/Varshneyprachi/">LeetCode</a>
+  <a href="https://prachi-portfolio-vert.vercel.app/">
+    🚀 Visit My Portfolio
+  </a>
 </p>
 
 ---
